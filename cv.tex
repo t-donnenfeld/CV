@@ -1,0 +1,164 @@
+%==========================
+%  Minimal Nordic CV
+%  One-page, clean & modern
+%  Requires XeLaTeX or LuaLaTeX
+%==========================
+
+\documentclass[a4paper,10pt]{article}
+
+%---------- Packages ----------
+\usepackage[margin=1.2cm]{geometry}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+%---------- Fonts ----------
+\usepackage{fontspec}
+\setmainfont{Roboto}[
+    Path = ./,
+    UprightFont = *-Regular,
+    BoldFont = *-Bold,
+    ItalicFont = *-Italic
+]
+
+%---------- Colors ----------
+\definecolor{main}{HTML}{222831}
+\definecolor{accent}{HTML}{6C63FF}
+\definecolor{textgray}{HTML}{555555}
+
+%---------- Section styling ----------
+\titleformat{\section}{\large\bfseries\color{main}}{}{0em}{}[\titlerule]
+
+%---------- Document ----------
+\begin{document}
+
+%====================================
+%             HEADER
+%====================================
+
+\begin{center}
+    {\Huge \textbf{Théotime Donnenfeld}}\\[4pt]
+    \small Software Engineer — Backend · Middleware · Distributed Systems\\[4pt]
+    \faMapMarker*~Paris / Luxembourg \quad
+    \faPhone*~+33 6 13 86 76 98 \quad
+    \faEnvelope*~\href{mailto:tdonnenfeld@gmail.com}{tdonnenfeld@gmail.com} \\
+\end{center}
+
+\vspace{0.2cm}
+
+%====================================
+%            SUMMARY
+%====================================
+
+\section*{Summary}
+Software Engineer with experience in backend systems, middleware integration, microservices and cloud environments. Strong background in distributed architectures, HPC and resilient data pipelines. Worked in major international environments (AXA, Mastercard/Wega). Passionate about robust system design, performance and automation.
+
+%====================================
+%            EXPERIENCE
+%====================================
+
+\section*{Experience}
+
+\textbf{EXTIA — Software Engineer (Client: AXA)} \hfill \textit{Paris · 2021–Present}\\[-4pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item EIP developer working on middleware systems using \textbf{webMethods} and \textbf{Spring Boot}.
+    \item Implemented integration pipelines across Azure services, internal AXA tools and Elastic/Kibana stacks.
+    \item Built and maintained resilient data-handling microservices with strong focus on observability.
+    \item Worked on architecture patterns, fault tolerance and large-scale message flows.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{InTech SA — Software Engineer} \hfill \textit{Luxembourg · 2019–2021}\\[-4pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Mastercard/Wega: maintained and expanded backend for Node.js microservice ecosystem.
+    \item Victor Buck Services: maintained electronic signature platform (Java/Spring).
+    \item HR internal platform: Angular + Spring Boot (from-scratch development).
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{InTech SA — Intern (Bibliothèques Sans Frontières)} \hfill \textit{Luxembourg · 2019}\\[-4pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Automated provisioning of Raspbian images using \textbf{Ansible}.
+    \item Python log parser development.
+    \item Deployment automation for Raspberry Pi fleet.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{Civocracy — Web Developer Intern} \hfill \textit{Berlin · 2018}\\[-4pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Full-stack development using \textbf{EmberJS} and AWS.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{INT Incubator — Start-up Project} \hfill \textit{Evry · 2017}\\[-4pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Built a geolocation Android app: Node.js + Express backend, MongoDB, SCRUM workflow.
+\end{itemize}
+
+%====================================
+%            EDUCATION
+%====================================
+
+\section*{Education}
+
+\textbf{ENSIIE Engineering School} \hfill \textit{Evry · 2017–2019}\\[-6pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Specialization in \textbf{High Performance Computing}: MPI, pThreads, C, HPC Linux admin, cloud.
+\end{itemize}
+
+\textbf{CPGE PCSI/PC* — Pierre Corneille High School} \hfill \textit{Rouen · 2013–2016}\\[-6pt]
+\begin{itemize}[leftmargin=1.2em]
+    \item Preparatory Classes for competitive engineering schools.
+\end{itemize}
+
+\textbf{French Baccalaureate (International Section)} \hfill \textit{2013}\\[-6pt]
+
+%====================================
+%            SKILLS
+%====================================
+
+\section*{Skills}
+
+\textbf{Programming}  
+C, Python, Java, C++, JavaScript/Node.js
+
+\textbf{Backend / Middleware}  
+Spring Boot, webMethods, microservices, REST APIs
+
+\textbf{DevOps \& Cloud}  
+Azure, AWS (basics), CI/CD, Ansible, Linux, Docker
+
+\textbf{Databases}  
+MySQL, MongoDB
+
+\textbf{Parallel Computing / HPC}  
+MPI, OpenMP
+
+\textbf{Tools}  
+Kibana, Elastic Stack, Postman, SOAP UI, Git
+
+%====================================
+%            LANGUAGES
+%====================================
+
+\section*{Languages}
+
+\textbf{French}: Native \quad
+\textbf{English}: Fluent \quad
+\textbf{German}: Basic
+
+%====================================
+
+\end{document}
+
