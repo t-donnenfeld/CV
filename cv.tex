@@ -1,12 +1,5 @@
-%==========================
-%  Minimal Nordic CV
-%  One-page, clean & modern
-%  Requires XeLaTeX or LuaLaTeX
-%==========================
-
 \documentclass[a4paper,10pt]{article}
 
-%---------- Packages ----------
 \usepackage[margin=1.2cm]{geometry}
 \usepackage{parskip}
 \usepackage{titlesec}
@@ -18,141 +11,190 @@
 \usepackage{multicol}
 \usepackage{tabularx}
 \usepackage{xcolor}
-
-%---------- Fonts ----------
 \usepackage{fontspec}
 
-%---------- Colors ----------
+
 \definecolor{main}{HTML}{222831}
-\definecolor{accent}{HTML}{6C63FF}
 \definecolor{textgray}{HTML}{555555}
 
-%---------- Section styling ----------
 \titleformat{\section}{\large\bfseries\color{main}}{}{0em}{}[\titlerule]
 
-%---------- Document ----------
+\setlength{\columnsep}{1cm}
+
 \begin{document}
 
-%====================================
-%             HEADER
-%====================================
+%==========================================================
+% HEADER
+%==========================================================
 
 \begin{center}
     {\Huge \textbf{Théotime Donnenfeld}}\\[4pt]
-    \small Software Engineer — Backend · Middleware · Distributed Systems\\[4pt]
-    \faMapMarker~Paris/Barcelona \quad
-    | \quad \faPhone~+33 6 13 86 76 98 \quad
-    | \quad \faEnvelope~\href{mailto:tdonnenfeld@gmail.com}{tdonnenfeld@gmail.com} \\
+    \small Software Engineer\\[4pt]
+    \faMapMarker~Paris · Barcelona \quad | \quad 
+    \faPhone~+33 6 13 86 76 98 \quad | \quad
+    \faEnvelope~\href{mailto:tdonnenfeld@gmail.com}{tdonnenfeld@gmail.com}
 \end{center}
 
-\vspace{0.2cm}
+\vspace{0.3cm}
 
-%====================================
-%            SUMMARY
-%====================================
+%==========================================================
+% TWO COLUMNS START
+%==========================================================
 
-\section*{Summary}
-Software Engineer with experience in backend systems, middleware integration, microservices and cloud environments. Strong background in distributed architectures, HPC and resilient data pipelines. Worked in major international environments (AXA, Mastercard/Wega). Passionate about robust system design, performance and automation.
+\begin{multicols}{2}
 
-%====================================
-%            EXPERIENCE
-%====================================
-
-\section*{Experience}
-
-\textbf{EXTIA — Software Engineer (Client: AXA)} \hfill \textit{Paris · 2021–Present}\\[-4pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item EIP developer working on middleware systems using \textbf{webMethods} and \textbf{Spring Boot}.
-    \item Implemented integration pipelines across Azure services, internal AXA tools and Elastic/Kibana stacks.
-    \item Built and maintained resilient data-handling microservices with strong focus on observability.
-    \item Worked on architecture patterns, fault tolerance and large-scale message flows.
-\end{itemize}
-
-\vspace{3pt}
-
-\textbf{InTech SA — Software Engineer} \hfill \textit{Luxembourg · 2019–2021}\\[-4pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Mastercard/Wega: maintained and expanded backend for Node.js microservice ecosystem.
-    \item Victor Buck Services: maintained electronic signature platform (Java/Spring).
-    \item HR internal platform: Angular + Spring Boot (from-scratch development).
-\end{itemize}
-
-\vspace{3pt}
-
-\textbf{InTech SA — Intern (Bibliothèques Sans Frontières)} \hfill \textit{Luxembourg · 2019}\\[-4pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Automated provisioning of Raspbian images using \textbf{Ansible}.
-    \item Python log parser development.
-    \item Deployment automation for Raspberry Pi fleet.
-\end{itemize}
-
-\vspace{3pt}
-
-\textbf{Civocracy — Web Developer Intern} \hfill \textit{Berlin · 2018}\\[-4pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Full-stack development using \textbf{EmberJS} and AWS.
-\end{itemize}
-
-\vspace{3pt}
-
-\textbf{INT Incubator — Start-up Project} \hfill \textit{Evry · 2017}\\[-4pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Built a geolocation Android app: Node.js + Express backend, MongoDB, SCRUM workflow.
-\end{itemize}
-
-%====================================
-%            EDUCATION
-%====================================
+%==========================================================
+% LEFT COLUMN
+%==========================================================
 
 \section*{Education}
 
-\textbf{ENSIIE Engineering School} \hfill \textit{Evry · 2017–2019}\\[-6pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Specialization in \textbf{High Performance Computing}: MPI, pThreads, C, HPC Linux admin, cloud.
+\textbf{Master — Research \& Innovation}  
+\textit{UAB · Barcelona · 2025–2026}
+\begin{itemize}[leftmargin=1em]
+    \item Information theory
+    \item HPC
+    \item Cryptography \& data transmission
+    \item Web development
+    \item Deep learning
 \end{itemize}
 
-\textbf{CPGE PCSI/PC* — Pierre Corneille High School} \hfill \textit{Rouen · 2013–2016}\\[-6pt]
-\begin{itemize}[leftmargin=1.2em]
-    \item Preparatory Classes for competitive engineering schools.
+\textbf{Master — High Performance Computing}  
+\textit{ENSIIE · Evry · 2016–2019}
+\begin{itemize}[leftmargin=1em]
+    \item Scientific programming (C++/Armadillo, Python)
+    \item Cluster software (Puppet, SLURM, LDAP, DNS)
+    \item Advanced compilation
+    \item Python for data science
 \end{itemize}
 
-\textbf{French Baccalaureate (International Section)} \hfill \textit{2013}\\[-6pt]
+\textbf{CPGE PCSI/PC*}  
+\textit{Rouen · 2013–2016}
 
-%====================================
-%            SKILLS
-%====================================
+\vspace{0.4cm}
+
+%==========================================================
+% SKILLS
+%==========================================================
 
 \section*{Skills}
 
-\textbf{Programming}  
-C, Python, Java, C++, JavaScript/Node.js
+\textbf{Backend}  
+Java, SpringBoot, WebMethods, NodeJS
 
-\textbf{Backend / Middleware}  
-Spring Boot, webMethods, microservices, REST APIs
+\textbf{Frontend}  
+AngularJS, Angular 10
 
-\textbf{DevOps \& Cloud}  
-Azure, AWS (basics), CI/CD, Ansible, Linux, Docker
+\textbf{DevOps}  
+Azure, Docker, Vault, Jenkins, Git
 
 \textbf{Databases}  
 MySQL, MongoDB
 
-\textbf{Parallel Computing / HPC}  
-MPI, OpenMP
+\textbf{Cloud \& Infra}  
+AWS, Linux admin, ELK stack
 
-\textbf{Tools}  
-Kibana, Elastic Stack, Postman, SOAP UI, Git
+\textbf{Other}  
+CI/CD, Microservices, API architecture
 
-%====================================
-%            LANGUAGES
-%====================================
+\vspace{0.4cm}
+
+%==========================================================
+% LANGUAGES
+%==========================================================
 
 \section*{Languages}
 
-\textbf{French}: Native \quad
-\textbf{English}: Fluent \quad
-\textbf{German}: Basic
+\textbf{French}: Native  
+\textbf{English}: C1  
+\textbf{German}: B1  
 
-%====================================
+\vspace{0.4cm}
+
+%==========================================================
+% HOBBIES
+%==========================================================
+
+\section*{Hobbies}
+
+Thai boxing  
+Chess  
+Coding competitions  
+
+%==========================================================
+% RIGHT COLUMN
+%==========================================================
+
+\columnbreak
+
+\section*{Work Experience}
+
+%---------------- AXA ----------------
+\textbf{Software Engineer — AXA}  
+\textit{Paris · Dec 2022 – Today}
+\begin{itemize}[leftmargin=1.2em]
+    \item Java SpringBoot APIs development.
+    \item Development of AXA’s internal SpringBoot framework.
+    \item Organizing API exposition through WebMethods.
+    \item Designing and architecting complex API orchestrations.
+    \item Continuous integration and multi-env deployments.
+    \item Member of AXA’s security group.
+    \item Agile workflow with JIRA, Trello, Confluence.
+\end{itemize}
+
+\textit{\footnotesize Skills: Java, WebMethods, Azure, OAuth2, REST, SOAP, ELK, SonarQube, Docker, Podman, PKI}
+
+\vspace{0.3cm}
+
+%---------------- EXTIA ----------------
+\textbf{Consultant Software Engineer — EXTIA (Client: AXA)}  
+\textit{Paris · 2021 – 2022}
+\begin{itemize}[leftmargin=1.2em]
+    \item EIP (Enterprise Integration Platform) development.
+    \item Java SpringBoot APIs and system integrations.
+\end{itemize}
+
+\textit{\footnotesize Skills: Java, WebMethods}
+
+\vspace{0.3cm}
+
+%---------------- INTECH ----------------
+\textbf{Consultant Software Engineer — InTech}  
+\textit{Luxembourg · 2019 – 2021}
+\begin{itemize}[leftmargin=1.2em]
+    \item HR internal platform (Angular + SpringBoot).
+    \item Vega–Mastercard: NodeJS microservices fleet.
+    \item Victor Buck Services: Digital signature (NodeJS + AngularJS → Angular 10).
+\end{itemize}
+
+\textit{\footnotesize Skills: NodeJS, Angular 10, AngularJS, SpringBoot, Microservices, Vault, Jenkins}
+
+\vspace{0.3cm}
+
+%---------------- INTECH INTERN ----------------
+\textbf{Web Development Internship — InTech}  
+\textit{Luxembourg · 2019}
+\begin{itemize}[leftmargin=1.2em]
+    \item NGO “Libraries Without Borders”.
+    \item Ansible automation of Raspbian image deployment.
+    \item Cockpit administration plugins.
+\end{itemize}
+
+\textit{\footnotesize Skills: VueJS, Docker, Ansible, Linux admin, IoT, qEmu, Python}
+
+\vspace{0.3cm}
+
+%---------------- CIVOCRACY ----------------
+\textbf{Web Development Internship — Civocracy}  
+\textit{Berlin · 2018}
+\begin{itemize}[leftmargin=1.2em]
+    \item Maintenance and development of civocracy.org.
+    \item International team collaboration.
+\end{itemize}
+
+\textit{\footnotesize Skills: EmberJS, AWS, Symfony PHP, Agile}
+
+\end{multicols}
 
 \end{document}
 
