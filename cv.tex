@@ -12,6 +12,8 @@
 \usepackage{tabularx}
 \usepackage{xcolor}
 \usepackage{fontspec}
+\usepackage[none]{hyphenat}
+
 
 
 \definecolor{main}{HTML}{222831}
@@ -20,6 +22,11 @@
 \titleformat{\section}{\large\bfseries\color{main}}{}{0em}{}[\titlerule]
 
 \setlength{\columnsep}{1cm}
+\setlist[itemize]{nosep, leftmargin=1.1em, itemsep=1pt, topsep=1pt}
+\renewcommand{\labelitemi}{\tiny$\bullet$}
+\setlength{\columnseprule}{0.2pt}
+\def\columnseprulecolor{\color{textgray}}
+
 
 \begin{document}
 
@@ -37,6 +44,89 @@
 
 \vspace{0.3cm}
 
+\section*{Work Experience}
+
+%---------------- AXA ----------------
+\textbf{Software Engineer — AXA}  
+\textit{Paris · 2022 – September 2025}
+
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+    \item Java SpringBoot APIs development.
+    \item Development of AXA’s internal SpringBoot framework.
+    \item Organizing API exposition through WebMethods.
+    \item Designing complex API orchestrations.
+    \item Continuous integration and multi-env deployments.
+    \item Member of AXA’s security group.
+    \item Agile workflow with JIRA, Trello, Confluence.
+\end{itemize}
+\end{multicols}
+
+{\footnotesize\textit{Skills: Java, WebMethods, Azure, OAuth2, REST, SOAP, ELK, SonarQube, Docker, Podman, PKI}}
+
+\vspace{0.4cm}
+
+%---------------- EXTIA ----------------
+\textbf{Consultant Software Engineer — EXTIA (Client: AXA)}  
+\textit{Paris · 2021 – 2022}
+
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+    \item EIP (Enterprise Integration Platform) development.
+    \item Java SpringBoot APIs and system integrations.
+\end{itemize}
+\end{multicols}
+
+{\footnotesize\textit{Skills: Java, WebMethods}}
+
+\vspace{0.4cm}
+
+%---------------- INTECH ----------------
+\textbf{Consultant Software Engineer — InTech}  
+\textit{Luxembourg · 2019 – 2021}
+
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+    \item HR internal platform (Angular + SpringBoot).
+    \item Vega–Mastercard: NodeJS microservices fleet.
+    \item Victor Buck Services: Digital signature system (NodeJS + Angular).
+\end{itemize}
+\end{multicols}
+
+{\footnotesize\textit{Skills: NodeJS, Angular 10, AngularJS, SpringBoot, Microservices, Vault, Jenkins}}
+
+\vspace{0.3cm}
+
+%---------------- INTECH INTERN ----------------
+\textbf{Web Development Internship — InTech}  
+\textit{Luxembourg · 2019}
+
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+    \item NGO “Libraries Without Borders”.
+    \item Ansible automation of Raspbian image deployment.
+    \item Cockpit administration plugins.
+\end{itemize}
+\end{multicols}
+
+{\footnotesize\textit{Skills: VueJS, Docker, Ansible, Linux admin, IoT, qEmu, Python}}
+
+\vspace{0.3cm}
+
+%---------------- CIVOCRACY ----------------
+\textbf{Web Development Internship — Civocracy}  
+\textit{Berlin · 2018}
+
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+    \item Maintenance and development of civocracy.org.
+    \item International team collaboration.
+\end{itemize}
+\end{multicols}
+
+{\footnotesize\textit{Skills: EmberJS, AWS, Symfony PHP, Agile}}
+
+
 %==========================================================
 % TWO COLUMNS START
 %==========================================================
@@ -50,28 +140,31 @@
 \section*{Education}
 
 \textbf{Master — Research \& Innovation}  
-\textit{UAB · Barcelona · 2025–2026}
-\begin{itemize}[leftmargin=1em]
-    \item Information theory
-    \item HPC
-    \item Cryptography \& data transmission
-    \item Web development
-    \item Deep learning
-\end{itemize}
+\textit{UAB · Barcelona · 2025–2026}\\[-2pt]
+{\footnotesize\color{textgray}%
+Information theory · HPC · Cryptography \& data transmission · Web development · Deep learning%
+}
+
+\vspace{3pt}
 
 \textbf{Master — High Performance Computing}  
-\textit{ENSIIE · Evry · 2016–2019}
-\begin{itemize}[leftmargin=1em]
-    \item Scientific programming (C++/Armadillo, Python)
-    \item Cluster software (Puppet, SLURM, LDAP, DNS)
-    \item Advanced compilation
-    \item Python for data science
-\end{itemize}
+\textit{ENSIIE · Evry · 2016–2019}\\[-2pt]
+{\footnotesize\color{textgray}%
+Scientific programming (C++/Armadillo, Python) · Cluster software (Puppet, SLURM, LDAP, DNS) · Advanced compilation · Python for data science%
+}
+
+\vspace{3pt}
 
 \textbf{CPGE PCSI/PC*}  
 \textit{Rouen · 2013–2016}
 
-\vspace{0.4cm}
+\columnbreak
+
+
+
+%==========================================================
+% RIGHT COLUMN
+%==========================================================
 
 %==========================================================
 % SKILLS
@@ -80,24 +173,25 @@
 \section*{Skills}
 
 \textbf{Backend}  
-Java, SpringBoot, WebMethods, NodeJS
+\textit{Java, SpringBoot, WebMethods, NodeJS}
+
 
 \textbf{Frontend}  
-AngularJS, Angular 10
+\textit{AngularJS, Angular 10}
 
 \textbf{DevOps}  
-Azure, Docker, Vault, Jenkins, Git
+\textit{Azure, Docker, Vault, Jenkins, Git}
 
-\textbf{Databases}  
-MySQL, MongoDB
+
+\textbf{Databases}
+\textit{MySQL, MongoDB}
+
 
 \textbf{Cloud \& Infra}  
-AWS, Linux admin, ELK stack
+\textit{AWS, Linux admin, ELK stack}
 
-\textbf{Other}  
-CI/CD, Microservices, API architecture
-
-\vspace{0.4cm}
+\textbf{Other}
+\textit{CI/CD, Microservices, API architecture}
 
 %==========================================================
 % LANGUAGES
@@ -106,95 +200,15 @@ CI/CD, Microservices, API architecture
 \section*{Languages}
 
 \textbf{French}: Native  
+
+
 \textbf{English}: C1  
-\textbf{German}: B1  
 
-\vspace{0.4cm}
 
-%==========================================================
-% HOBBIES
-%==========================================================
-
-\section*{Hobbies}
-
-Thai boxing  
-Chess  
-Coding competitions  
-
-%==========================================================
-% RIGHT COLUMN
-%==========================================================
-
-\columnbreak
-
-\section*{Work Experience}
-
-%---------------- AXA ----------------
-\textbf{Software Engineer — AXA}  
-\textit{Paris · Dec 2022 – Today}
-\begin{itemize}[leftmargin=1.2em]
-    \item Java SpringBoot APIs development.
-    \item Development of AXA’s internal SpringBoot framework.
-    \item Organizing API exposition through WebMethods.
-    \item Designing and architecting complex API orchestrations.
-    \item Continuous integration and multi-env deployments.
-    \item Member of AXA’s security group.
-    \item Agile workflow with JIRA, Trello, Confluence.
-\end{itemize}
-
-\textit{\footnotesize Skills: Java, WebMethods, Azure, OAuth2, REST, SOAP, ELK, SonarQube, Docker, Podman, PKI}
-
-\vspace{0.3cm}
-
-%---------------- EXTIA ----------------
-\textbf{Consultant Software Engineer — EXTIA (Client: AXA)}  
-\textit{Paris · 2021 – 2022}
-\begin{itemize}[leftmargin=1.2em]
-    \item EIP (Enterprise Integration Platform) development.
-    \item Java SpringBoot APIs and system integrations.
-\end{itemize}
-
-\textit{\footnotesize Skills: Java, WebMethods}
-
-\vspace{0.3cm}
-
-%---------------- INTECH ----------------
-\textbf{Consultant Software Engineer — InTech}  
-\textit{Luxembourg · 2019 – 2021}
-\begin{itemize}[leftmargin=1.2em]
-    \item HR internal platform (Angular + SpringBoot).
-    \item Vega–Mastercard: NodeJS microservices fleet.
-    \item Victor Buck Services: Digital signature (NodeJS + AngularJS → Angular 10).
-\end{itemize}
-
-\textit{\footnotesize Skills: NodeJS, Angular 10, AngularJS, SpringBoot, Microservices, Vault, Jenkins}
-
-\vspace{0.3cm}
-
-%---------------- INTECH INTERN ----------------
-\textbf{Web Development Internship — InTech}  
-\textit{Luxembourg · 2019}
-\begin{itemize}[leftmargin=1.2em]
-    \item NGO “Libraries Without Borders”.
-    \item Ansible automation of Raspbian image deployment.
-    \item Cockpit administration plugins.
-\end{itemize}
-
-\textit{\footnotesize Skills: VueJS, Docker, Ansible, Linux admin, IoT, qEmu, Python}
-
-\vspace{0.3cm}
-
-%---------------- CIVOCRACY ----------------
-\textbf{Web Development Internship — Civocracy}  
-\textit{Berlin · 2018}
-\begin{itemize}[leftmargin=1.2em]
-    \item Maintenance and development of civocracy.org.
-    \item International team collaboration.
-\end{itemize}
-
-\textit{\footnotesize Skills: EmberJS, AWS, Symfony PHP, Agile}
+\textbf{German}: B1
 
 \end{multicols}
 
 \end{document}
+
 
